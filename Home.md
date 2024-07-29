@@ -2,6 +2,10 @@ Welcome to the ms-ecommerce wiki!
 
 # Endpoints
 
+## Environments
+
+- Local -> `http://localhost:3000`
+
 ## user-service
 
 ### `Create new user`
@@ -52,6 +56,7 @@ Endpoint: `/api/v1/user/{userId}`
 ### `Update User`
 
 Method: `PUT`
+
 Endpoint: `/api/v1/user/{userId}`
 
 Payload example:
