@@ -14,11 +14,11 @@ This project will be develop with `go/golang`, `docker`, `kubernetes`, `RabbitMQ
 
 # Microservices
 
-[Microservices Design](./Microservices_verview.md)
+[Microservices Design](https://github.com/Kiyosh31/ms-ecommerce/wiki/Microservices_Overview)
 
 # How to create a new microservice
 
-[Create new microservice](./Create_New_Microservice.md)
+[Create new microservice](https://github.com/Kiyosh31/ms-ecommerce/wiki/DatabaseCreate_New_Microservice)
 
 # Environments
 
