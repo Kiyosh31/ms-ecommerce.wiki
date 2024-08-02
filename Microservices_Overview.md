@@ -21,7 +21,7 @@
   - Get user details
   - Manage user addresses
     Get order history
-  - Generate auth token
+  - Generate and validate authentication and authorization
 - **Database**: `users` collection.
 
 ## Product Service

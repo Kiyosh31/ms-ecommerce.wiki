@@ -14,6 +14,19 @@ All database will be develop in `MongoDB Atlas`
 | password  | string             |
 | addresses | Embebbed documents |
 | orders    | Array[ObjectId]    |
+| isActive  | boolean            |
+
+### Address embebbed document
+
+| Field   | Type     |
+| ------- | -------- |
+| \_id    | ObjectId |
+| name    | string   |
+| street  | string   |
+| city    | string   |
+| state   | string   |
+| country | string   |
+| zipCode | Decimal  |
 
 ## Products
 
