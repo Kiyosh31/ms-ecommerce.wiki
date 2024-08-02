@@ -18,7 +18,7 @@ This project will be develop with `go/golang`, `docker`, `kubernetes`, `RabbitMQ
 
 # How to create a new microservice
 
-[Create new microservice](https://github.com/Kiyosh31/ms-ecommerce/wiki/DatabaseCreate_New_Microservice)
+[Create new microservice](https://github.com/Kiyosh31/ms-ecommerce/wiki/Create_New_Microservice)
 
 # Environments
 
