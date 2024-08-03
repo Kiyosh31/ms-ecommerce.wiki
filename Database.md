@@ -46,12 +46,11 @@ All database will be develop in `MongoDB Atlas`
 
 ### Categories
 
-| Field          | Type     |
-| -------------- | -------- |
-| \_id           | ObjectId |
-| name           | string   |
-| description    | string   |
-| parentCategory | ObjectId |
+| Field       | Type     |
+| ----------- | -------- |
+| \_id        | ObjectId |
+| name        | string   |
+| description | string   |
 
 ### Brands
 
